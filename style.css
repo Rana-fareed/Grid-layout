@@ -1,0 +1,44 @@
+
+.container{
+    display: grid;
+    grid-template-columns: 400px;
+    grid-template-rows: 150px 300px 300px 150px;
+    gap: 10px;
+}
+.box{
+    border: 3px solid black;
+    text-align: center;
+}
+.box1{
+    background-color: greenyellow;
+    grid-column-start: 1;
+    grid-column-end: 4;
+    padding-top: 2rem;
+}
+.box2{
+    background-color: greenyellow;
+    grid-row-start: 2;
+    grid-row-end: 4;
+    padding-top: 15rem;
+}
+.box3{
+    background-color: greenyellow;
+    grid-column-start: 2;
+    grid-column-end: 4;
+    padding-top: 6rem;
+}
+.box4{
+    background-color: greenyellow;
+    padding-top: 6rem;
+
+}
+.box5{
+    background-color: greenyellow;
+    padding-top: 6rem;
+}
+.box6{
+    background-color: greenyellow;
+    grid-column-start: 1;
+    grid-column-end: 4;
+    padding-top: 2rem;
+}
